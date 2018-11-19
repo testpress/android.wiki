@@ -22,8 +22,8 @@
 4. Goto `OAuth consent screen` tab.
 5. Modify app name & support email
 6. Enter institute host URL in `Authorized domains` & save.
-7. Perform [these steps](https://github.com/testpress/android/wiki/_new#enable-google-sign-in-for-a-non-white-labeled-institute)
-8. Perform [Provide custom Google API key for FCM](https://github.com/testpress/android/wiki/_new#provide-custom-google-api-key-for-fcm) to support FCM in android app.
+7. Perform [these steps](https://github.com/testpress/android/wiki/Enable-Google-sign-in#enable-google-sign-in-for-a-non-white-labeled-institute)
+8. Perform [Provide custom Google API key for FCM](https://github.com/testpress/android/wiki/Enable-Google-sign-in#provide-custom-google-api-key-for-fcm) to support FCM in android app.
 
 ### Provide custom Google API key for FCM
 
