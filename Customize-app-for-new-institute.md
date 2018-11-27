@@ -2,7 +2,8 @@
 1. Checkout new branch from master(`git checkout -b newInstituteName`)
 2. Download [google-services.json](https://github.com/testpress/android/wiki/Download-google-servies.json-file) file & replace with existing file in app(`app/google-services.json`). <img src="https://i.stack.imgur.com/BFmz5.png" width="500">
 3. Replace [custom images for institute](https://github.com/testpress/android/wiki/Custom-images-for-institutes#images-needs-to-replace-inside-the-app).
-4. Update [config.json](https://github.com/testpress/android/blob/master/app/src/main/assets/config.json) file with institute details(Fields must needs to update `testpress_site_subdomain`, `package_name`, `app_name`, `primary_color`).
+4. Update [config.json](https://github.com/testpress/android/blob/master/app/src/main/assets/config.json) file with institute details(Fields must needs to update `testpress_site_subdomain`, `package_name`, `app_name`, `primary_color`, `share_message`).
+5. Optionally update `allow_anonymous_user`, etc.
 
 Check this diff for further clarification https://github.com/testpress/android/compare/arise.
 
