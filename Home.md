@@ -1,6 +1,6 @@
 Welcome to the **Testpress Android APP** wiki!
 
-## Step to publish a new app
+## Steps to publish a new app
 
 1 - Create image assets for the app. [Ref](https://github.com/testpress/android/wiki/Custom-images-for-institutes)
 
