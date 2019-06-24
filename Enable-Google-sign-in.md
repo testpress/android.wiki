@@ -4,7 +4,7 @@
 3. Goto `credentials` tab.
 4. Click `web client` in `OAuth 2.0 client IDs`.
 9. Enter institute URL in `Authorized JavaScript origins` & save.
-10. Again go to `web client` and copy `Client ID` & `Client secret` and enter in Testpress site at `Apps` -> `Social Login` & enable.
+10. Again go to `web Application` and copy `Client ID` & `Client secret` and enter in Testpress site at `Apps` -> `Social Login` & enable.
 
 # Enable Google sign-in for a white-labeled institute
 
