@@ -1,6 +1,6 @@
 After customizing the app it's time to publish it.
 
-login with Gmail got to [Publish app](https://play.google.com/apps/publish/?account=8968258241865122311#AppListPlace)
+login with Gmail go to [Publish app](https://play.google.com/apps/publish/?account=8968258241865122311#AppListPlace)
 
 1- Select testpress(if the client does not want the app to be published from there account)
 
