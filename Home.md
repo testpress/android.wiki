@@ -14,6 +14,8 @@ Welcome to the **Testpress Android APP** wiki!
 
 	> Android studio->Build->Generate signed Bundle/App->Select APK or bundle->Provide keystore file path->Select release,v1 & v2->Finish
 
+### Can be done after deploying
+
 6 - Generate and add a hash key for retrieving OTP SMS automatically in Institute settings (Android app hash key). [Ref](https://github.com/testpress/android/wiki/Generate-android-app-hash-key)
 
 7 - Update **Google API Key for GCM** present in `Institute->apps->Google App`. Check [Ref](https://github.com/testpress/android/wiki/Enable-Google-sign-in#provide-custom-google-api-key-for-fcm)
