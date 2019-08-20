@@ -6,6 +6,7 @@
     - 96 × 96 (xhdpi)
     - 144 × 144 (xxhdpi)
     - 192 × 192 (xxxhdpi)
+	- 2048 x 2048
 
 3. splash_screen.png
     - LDPI:
