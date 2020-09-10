@@ -36,4 +36,4 @@
 #### Phase 2 Enter key in Testpress institute site:
 1. Goto apps in settings from the admin account.
 2. Click install `Google App`.
-3. At `Google API Key for GCM:` enter `Legacy server key` which is copied from Phase 1.
+3. At `Google API Key for GCM:` enter `Server key` which is copied from Phase 1.
