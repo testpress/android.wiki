@@ -31,7 +31,7 @@
 1. Login into https://console.firebase.google.com/
 2. Select project.
 3. Click settings(gear) icon near `Project Overview` and `Project settings`.
-4. Goto `Cloud Messaging` tab & copy “Legacy server key”.
+4. Goto `Cloud Messaging` tab & copy “Server key”.
 
 #### Phase 2 Enter key in Testpress institute site:
 1. Goto apps in settings from the admin account.
