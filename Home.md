@@ -18,7 +18,7 @@ Welcome to the **Testpress Android APP** wiki!
 
 6 - Generate and add a hash key for retrieving OTP SMS automatically in Institute settings (Android app hash key). [Ref](https://github.com/testpress/android/wiki/Generate-android-app-hash-key)
 
-7 - Update **Google API Key for GCM** present in `Institute->apps->Google App`. Check [Ref](https://github.com/testpress/android/wiki/Enable-Google-sign-in#provide-custom-google-api-key-for-fcm)
+7 - Update **Google API Key for GCM** present in `Institute->apps->FCM`. Check [Ref](https://github.com/testpress/android/wiki/Enable-Google-sign-in#provide-custom-google-api-key-for-fcm)
 
 8 - Update Facebook and Google id for Social-Login present in `Institute->apps->Social-Login`. Also, add the valid domain URL in the developer console. Check [Ref](https://github.com/testpress/android/wiki/Enable-Google-sign-in#user-content-phase-2-update-oauth-consent-screen--authorized-javascript-origins-in-google-developers-console)
 
