@@ -31,9 +31,11 @@
 1. Login into https://console.firebase.google.com/
 2. Select project.
 3. Click settings(gear) icon near `Project Overview` and `Project settings`.
-4. Goto `Cloud Messaging` tab & copy “Server key”.
+4. Copy “Project id”.
+5. Click `Server Accounts` tab and Click `Generate New Private Key`. This will download a json
 
 #### Phase 2 Enter key in Testpress institute site:
 1. Goto apps in settings from the admin account.
-2. Click install `Google App`.
-3. At `Google API Key for GCM:` enter `Server key` which is copied from Phase 1.
+2. Click install `FCM`.
+3. At `FCM Project Id` enter `Project Id` which is copied from Phase 1.
+4. At `FCM Service account Private Key` paster the json which was downloaded in Phase 1
