@@ -32,7 +32,7 @@
 2. Select project.
 3. Click settings(gear) icon near `Project Overview` and `Project settings`.
 4. Copy “Project id”.
-5. Click `Server Accounts` tab and Click `Generate New Private Key`. This will download a json
+5. Click `Service Accounts` tab and Click `Generate New Private Key`. This will download a json
 
 #### Phase 2 Enter key in Testpress institute site:
 1. Goto apps in settings from the admin account.
